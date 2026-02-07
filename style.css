@@ -3,25 +3,30 @@
   background-color: #a0ffb0;
 }
 
+html,
+body {
+  background-color: #30a070;
+}
+
+#back-panel {
+  max-width: 600px;
+  margin: auto;
+}
+
 h1 {
   color: black;
   padding: 3px;
-  border-style: dotted;
   text-align: center;
 }
 
 h3 {
   background-color: #80ffb0;
   padding: 3px;
-  border-style: solid;
-  border-color: black;
-  border-width: 3px;
+  border: 3px solid black;
 }
 
 img {
-  background-color: #80fff0;
-  border-style: solid;
-  padding: 10px;
+  border: solid;
 }
 
 ul {
